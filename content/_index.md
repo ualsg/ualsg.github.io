@@ -48,19 +48,6 @@ sections:
   
   - block: markdown
     content:
-      title:
-      text: |
-        {{% callout note %}}
-        **We are recruiting!** Two fully funded PhD positions in urban data science are open (August 2027 and January 2028 intakes). We also welcome postdoctoral candidates through external fellowship schemes at NUS. [Details and how to apply](/opportunities/vacancies/).
-        {{% /callout %}}
-    design:
-      columns: '1'
-      spacing:
-        padding: ["20px", "0", "20px", "0"]
-
-  
-  - block: markdown
-    content:
       title: About us
       text:         We are developing quantitative methods and tools that leverage emerging urban and geospatial data and AI to sense the form, function, and human experience of cities.
 

@@ -7,8 +7,11 @@ title = "Vacancy: PhD researchers in urban data science"
 {{< figure src="header.jpg" title="Photo by [Mike Enerio](https://unsplash.com/@mikeenerio) on [Unsplash](https://unsplash.com/photos/7ryPpZK1qV8)." >}}
 
 {{% callout note %}}
-The deadline to apply is 2026-11-29.
-Applications are submitted by email to [ual@nus.edu.sg](mailto:ual@nus.edu.sg) and must include a research proposal, among the other documents listed [below](#application).
+~~The deadline to apply is 2026-11-29.~~
+~~Applications are submitted by email to [ual@nus.edu.sg](mailto:ual@nus.edu.sg) and must include a research proposal, among the other documents listed [below](#application).~~
+It is not possible to apply anymore to these positions.
+Thanks to all the applicants for their interest.
+For new vacancies please follow our [opportunities page]({{< ref "/opportunities/vacancies.md" >}}).
 {{% /callout %}}
 
 ### Positions and research agenda
@@ -138,11 +141,14 @@ Feel free to check the rest of our website for further detailed information (e.g
 
 {{% callout note %}}
 The new PhDs will join us in the August 2027 or January 2028 intake.
-The application deadline is 29 November 2026.
+~~The application deadline is 29 November 2026.
 Shortlisted candidates will be interviewed in December 2026.
 The selected candidates will then apply through the official NUS admission process themselves, with our endorsement, by the [NUS deadline](https://cde.nus.edu.sg/graduate/graduate-programmes-by-research/application-period-2/) for their intake: 15 January 2027 for the August 2027 intake, or early August 2027 (to be confirmed by NUS) for the January 2028 intake.
 In the NUS application, they can reuse the materials submitted to us (e.g. the same research proposal), complemented with the documents required by NUS.
-As the timeline for the August 2027 intake is short, please plan ahead for the English language test (if required) and the reference letters required by NUS.
+As the timeline for the August 2027 intake is short, please plan ahead for the English language test (if required) and the reference letters required by NUS.~~
+It is not possible to apply anymore to these positions.
+Thanks to all the applicants for their interest.
+For new vacancies please follow our [opportunities page]({{< ref "/opportunities/vacancies.md" >}}).
 {{% /callout %}}
 
 Before preparing your application, please make sure that you understand:

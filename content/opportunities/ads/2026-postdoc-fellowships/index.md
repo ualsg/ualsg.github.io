@@ -9,9 +9,10 @@ title = "Vacancy: Postdoctoral researchers via external fellowship schemes at NU
 {{% callout note %}}
 These are externally funded fellowship schemes leading to positions in our Lab.
 If you are a strong match, we will support your application as your host / mentor at NUS.
-Deadlines of the current rounds: ~~30 October 2026 (NRF Postdoctoral Award) and~~ early December 2026 (Eric and Wendy Schmidt AI in Science Postdoctoral Fellowship, internal NUS deadline).
-It is not possible to apply anymore to the current round of the NRF Postdoctoral Award.
+~~Deadlines of the current rounds: 30 October 2026 (NRF Postdoctoral Award) and early December 2026 (Eric and Wendy Schmidt AI in Science Postdoctoral Fellowship, internal NUS deadline).~~
+It is not possible to apply anymore through us to the current rounds of these fellowships.
 Thanks to all the applicants for their interest.
+For new vacancies please follow our [opportunities page]({{< ref "/opportunities/vacancies.md" >}}).
 {{% /callout %}}
 
 ### External fellowships for a postdoc with us
@@ -45,8 +46,8 @@ The research proposal must be interdisciplinary and apply AI techniques to engin
 The application consists of the application form with a two-page research proposal, a comprehensive CV with the full publication list, your doctorate transcript or degree certificate, the mentor's confirmation, two reference letters (one from your PhD supervisor), and your three most relevant publications.
 More details are on the [official NUS page](https://www.nus.edu.sg/research/odprt-home/fellowships/eric-and-wendy-schmidt-ai-in-science-postdoctoral-fellowship) of the fellowship.
 
-The internal NUS deadline of the current round is in early December 2026.
-Please contact us at least a few weeks before that.
+~~The internal NUS deadline of the current round is in early December 2026.~~
+~~Please contact us at least a few weeks before that.~~ It is not possible to apply anymore to this round.
 
 ### Which one should you go for?
 
@@ -66,7 +67,14 @@ For more about the environment and what we look for, see our [About](/about) and
 
 ### How to get in touch
 
-Please apply by email to [ual@nus.edu.sg](mailto:ual@nus.edu.sg), indicating the scheme in the subject line (~~"NRF Postdoctoral Award" or~~ "Eric and Wendy Schmidt AI in Science Postdoctoral Fellowship"), and including:
+{{% callout note %}}
+The deadlines passed.
+It is not possible to apply anymore through us to the current rounds of these fellowships.
+Thanks to all the applicants for their interest.
+For new vacancies please follow our [opportunities page]({{< ref "/opportunities/vacancies.md" >}}).
+{{% /callout %}}
+
+Please apply by email to [ual@nus.edu.sg](mailto:ual@nus.edu.sg), indicating the scheme in the subject line ("NRF Postdoctoral Award" or "Eric and Wendy Schmidt AI in Science Postdoctoral Fellowship"), and including:
 
 + Your academic CV with the full publication list.
 + A few paragraphs on what you would like to work on and how it connects to our recent [publications](/publication).
