@@ -98,7 +98,7 @@ He is the founder and the principal investigator of the [NUS Urban Analytics Lab
 In the early stages of the Lab development, [he was appointed]({{< ref "/post/2020-07-filip-pyp/index.md" >}}) as NUS Presidential Young Professor.
 
 Filip has published around 200 peer-reviewed articles, which have been cited over 15,000 times, and some of the work has been translated into practice such as implementation in standards.
-His awards include the Young Researcher Award in GIScience from the Austrian Academy of Sciences, the Gill Memorial Award from the Royal Geographical Society (with the Institute of British Geographers), and the NUS Annual Teaching Excellence Award.
+His awards include the Waldo Tobler Young Researcher Award in GIScience from the Austrian Academy of Sciences, the Gill Memorial Award from the Royal Geographical Society (with the Institute of British Geographers), and the NUS Annual Teaching Excellence Award.
 He has supervised dozens of students, leading them to publications in leading journals and placements at top universities and organisations.
 He delivered invited talks at more than 150 universities, events, and organisations worldwide.
 Filip serves the community through associate editor roles in two journals in urban studies: Computers, Environment and Urban Systems & Landscape and Urban Planning.
@@ -143,4 +143,4 @@ The full list of his publications is available [here](https://filipbiljecki.com/
 * EuroSDR (association of European national mapping and cadastral agencies, and universities) award for the best PhD thesis related to GIS in Europe, 2017
 * PhD degree conferred with highest honours (given at Dutch universities for top 5% best theses), 2017
 * 3D GeoInfo best paper award, 2017
-* Austrian Academy of Sciences -- Young Researcher Award in GIScience, 2016
+* Austrian Academy of Sciences -- Waldo Tobler Young Researcher Award in GIScience, 2015
