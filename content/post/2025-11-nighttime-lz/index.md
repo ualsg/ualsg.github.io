@@ -18,7 +18,7 @@ pager: true
 # To use, add an image named `featured.jpg/png` to your page's folder.
 # Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
-  caption: "PhD defence of Binyu Lei"
+  caption: "The article in Lianhe Zaobao"
   focal_point: ""
   preview_only: true
 
