@@ -625,6 +625,27 @@ volume = {228}
 
 # With our friendly collaborators
 
+## NUS campus weather network dataset
+
+![](nus-campus-weather.png)
+
+| | |
+| ------------------| ------------------------------ |
+| Short description: | An hourly meteorological dataset from 40 weather stations across our campus in Singapore (23.5 stations per km²), covering all of 2025: air temperature, relative humidity, atmospheric pressure, solar irradiance, wind speed, and wind direction. It comes with a Python package for loading the data. |
+| Lead developer: | Joie Lim from the NUS College of Design and Engineering, as part of the CoolNUS-BEAM project |
+| Data: | [Zenodo](https://doi.org/10.5281/zenodo.24040853) and [Github](https://github.com/City-Syntax/nus-campus-weather-paper) |
+| Code: | [<i class="fab fa-github"></i>  Github repo](https://github.com/City-Syntax/nus-campus-weather) of the Python package [nus-campus-weather](https://pypi.org/project/nus-campus-weather/) |
+| Further reading: | Please read the [paper](https://doi.org/10.1038/s41597-026-08916-3) published in Scientific Data |
+| Citation: | {{< spoiler text="Click to view the BibTeX entry" >}}
+@article{2026_sd_weather,
+  author = {Lim, Joie and Ignatius, Marcel and Xu, Ruohan and Tong, Shanshan and Lu, Yijun and Tan, Erna and Lwin Oo, May and Chen, Xueyu and Zhu, Lujia and Biljecki, Filip and Miller, Clayton and Wong, Nyuk Hien and Chew, Lup Wai and Ang, Yu Qian},
+  doi = {10.1038/s41597-026-08916-3},
+  journal = {Scientific Data},
+  title = {An hourly meteorological dataset from a high-density 40-station campus weather network in tropical Singapore},
+  year = {2026}
+}
+{{< /spoiler >}}|
+
 ## ProbGLC
 
 ![](ProbGLC.png)
