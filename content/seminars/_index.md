@@ -105,7 +105,7 @@ Departing from the usual format, this time, we are hosting a joint seminar with 
 - Computational Urban Planning: Integrating Geospatial, Visual and Textual Data for Generating Urban Insights, by [Assoc Prof Zara Shabrina](https://www.kcl.ac.uk/people/zahratu-shabrina)
 - Flood Risk and Urban Perception: Deep Learning for Jakarta Flood Forecasting and Place Pulse Validation in China, by [Dr Jin Rui](https://jinrui.info)
 - Multi-scalar Urban Analytics with Graphs, by [Winston Yap](https://www.winstonyym.com)
-- Enhancing Holistic Building Properties for Informed Urban Planning and Design, by [Xiucheng Liang](https://ual.sg/author/liang-xiucheng/)
+- Enhancing Holistic Building Properties for Informed Urban Planning and Design, by [Xiucheng Liang](https://ual.sg/author/xiucheng-liang/)
 - Street-Level Sensing of Urban Environments: From Uncertainty to Enhanced Applications, by [Zicheng Fan](https://zichengfan.github.io)
 - Unifying and Quantifying Urban Comfort, by [Sijie Yang](https://sijie-yang.com)
 

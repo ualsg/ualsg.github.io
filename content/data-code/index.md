@@ -131,18 +131,16 @@ If you are interested in collaborating with us, please get in touch with the lea
 | ------------------| ------------------------------ |
 | Short description: | A simple and powerful platform for conducting streetscape perception surveys with image-based questions. |
 | Lead developer: | {{% mention "sijie" %}} |
-| Further reading: | Please read the [paper](https://doi.org/10.1016/j.buildenv.2025.112569) published in BAE |
+| Further reading: | Please read the [paper](https://doi.org/10.1177/23998083261516170) published in EPB |
 | Website: | [<i class="fas fa-home"></i> Website](https://sp-survey.org) |
 | Code: | [<i class="fab fa-github"></i>  Github repo](https://github.com/Sijie-Yang/SP-Survey) |
 | Citation: | {{< spoiler text="Click to view the BibTeX entry" >}}
-@article{2025_bae_thermal,
-  author = {Yang, Sijie and Chong, Adrian and Liu, Pengyuan and Biljecki, Filip},
-  doi = {10.1016/j.buildenv.2025.112569},
-  journal = {Building and Environment},
-  pages = {112569},
-  title = {Thermal comfort in sight: Thermal affordance and its visual assessment for sustainable streetscape design},
-  volume = {271},
-  year = {2025}
+@article{2026_epb_spsurvey,
+  author = {Yang, Sijie and Liang, Xiucheng and Gu, Youlong and Quintana, Matias and Ito, Koichi and Li, Jiatong and Torkko, Jussi and Fan, Zicheng and Biljecki, Filip},
+  doi = {10.1177/23998083261516170},
+  journal = {Environment and Planning B: Urban Analytics and City Science},
+  title = {SP-Survey: An open-source platform and template library for visual assessment of urban environments},
+  year = {2026}
 }
 {{< /spoiler >}}|
 

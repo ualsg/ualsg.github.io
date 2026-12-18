@@ -23,13 +23,20 @@ main:
     parent: 'about'
     url: '/doctors'
     weight: 15
-  - name: 'our seminars'
-    parent: 'about'
-    url: '/seminars'
-    weight: 15
   - name: news
     url: '/post'
     weight: 20
+  - name: events
+    url: '/events'
+    weight: 25
+  - name: 'our events'
+    parent: 'events'
+    url: '/events'
+    weight: 26
+  - name: 'our seminars'
+    parent: 'events'
+    url: '/seminars'
+    weight: 27
   - name: publications
     url: '/publication'
     weight: 30

@@ -31,17 +31,15 @@ It is available openly on [GitHub](https://github.com/Sijie-Yang/SP-Survey).
 
 If you use SP-Survey in a scientific context, please cite the paper:
 
-> Yang S, Chong A, Liu P, Biljecki F (2025): Thermal comfort in sight: Thermal affordance and its visual assessment for sustainable streetscape design. Building and Environment, 271: 112569. [<i class="ai ai-doi-square ai"></i> 10.1016/j.buildenv.2025.112569](https://doi.org/10.1016/j.buildenv.2025.112569) [<i class="far fa-file-pdf"></i> PDF](/publication/2025-bae-thermal/2025-bae-thermal.pdf)</i>
+> Yang S, Liang X, Gu Y, Quintana M, Ito K, Li J, Torkko J, Fan Z, Biljecki F (2026): SP-Survey: An open-source platform and template library for visual assessment of urban environments. Environment and Planning B: Urban Analytics and City Science. [<i class="ai ai-doi-square ai"></i> 10.1177/23998083261516170](https://doi.org/10.1177/23998083261516170) [<i class="far fa-file-pdf"></i> PDF](/publication/2026-epb-spsurvey/2026-epb-spsurvey.pdf)</i>
 
 ```bibtex
-@article{2025_bae_thermal,
-  author = {Yang, Sijie and Chong, Adrian and Liu, Pengyuan and Biljecki, Filip},
-  doi = {10.1016/j.buildenv.2025.112569},
-  journal = {Building and Environment},
-  pages = {112569},
-  title = {Thermal comfort in sight: Thermal affordance and its visual assessment for sustainable streetscape design},
-  volume = {271},
-  year = {2025}
+@article{2026_epb_spsurvey,
+  author = {Yang, Sijie and Liang, Xiucheng and Gu, Youlong and Quintana, Matias and Ito, Koichi and Li, Jiatong and Torkko, Jussi and Fan, Zicheng and Biljecki, Filip},
+  doi = {10.1177/23998083261516170},
+  journal = {Environment and Planning B: Urban Analytics and City Science},
+  title = {SP-Survey: An open-source platform and template library for visual assessment of urban environments},
+  year = {2026}
 }
 ```
 
