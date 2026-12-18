@@ -46,9 +46,9 @@ The link will be available here soon.
 
 | City | Start | End |
 |---|---|---|
-| Singapore, Beijing, Hong Kong | 09:30 | 13:30 |
-| Seoul | 10:30 | 14:30 |
-| Sydney | 12:30 | 16:30 |
+| Singapore, Beijing, Hong Kong | 09:30 | 14:00 |
+| Seoul | 10:30 | 15:00 |
+| Sydney | 12:30 | 17:00 |
 
 ## Programme
 
@@ -62,6 +62,8 @@ The detailed programme, with speakers and titles, will be published here once it
 - Research group of Prof [Jiangping Zhou](https://www.arch.hku.hk/staff/upad/zhou-jiangping/) at The University of Hong Kong
 - [Future Urban AI Studio](http://urbanintelligence.tech/eng.html), Tsinghua University: Prof Yuan Lai
 - [City Futures Research Centre](https://www.unsw.edu.au/research/city-futures), UNSW Sydney: Prof [Hoon Han](https://www.unsw.edu.au/staff/hoon-han)
+
+![Map of the Asia-Pacific region showing the cities and universities of the six founding groups](map.png "Map data: Natural Earth")
 
 ## Contact
 
