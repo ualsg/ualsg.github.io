@@ -37,7 +37,7 @@ CUSFAR is an annual online forum that brings together six research groups that s
 - [Urban Design & Spatial Analytics Lab](https://junhwan89.cafe24.com/), Hanyang University ([Sugie Lee](https://scholar.google.com/citations?user=7va0w5sAAAAJ));
 - [Urban Analytics Lab](/), National University of Singapore ({{% mention "filip" %}});
 - [City Energy Lab](https://gses.snu.ac.kr/research/laboratory/6), Seoul National University ([Steven Jige Quan](https://gses.snu.ac.kr/people/faculty/7));
-- Research group of [Jiangping Zhou](https://www.arch.hku.hk/staff/upad/zhou-jiangping/), The University of Hong Kong;
+- [MUSE Group (Mobility, Urban Space and Everyday Life)](https://musehku.github.io/), The University of Hong Kong ([Jiangping Zhou](https://www.arch.hku.hk/staff/upad/zhou-jiangping/));
 - [Future Urban AI Studio](http://urbanintelligence.tech/eng.html), Tsinghua University (Yuan Lai);
 - [City Futures Research Centre](https://www.unsw.edu.au/research/city-futures), UNSW Sydney ([Hoon Han](https://www.unsw.edu.au/staff/hoon-han)).
 

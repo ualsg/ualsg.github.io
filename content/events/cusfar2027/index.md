@@ -59,7 +59,7 @@ The detailed programme, with speakers and titles, will be published here once it
 - [Urban Design & Spatial Analytics Lab](https://junhwan89.cafe24.com/), Hanyang University: Prof [Sugie Lee](https://scholar.google.com/citations?user=7va0w5sAAAAJ)
 - [Urban Analytics Lab](/), National University of Singapore: Prof {{% mention "filip" %}}, host of this edition
 - [City Energy Lab](https://gses.snu.ac.kr/research/laboratory/6), Seoul National University: Prof [Steven Jige Quan](https://gses.snu.ac.kr/people/faculty/7)
-- Research group of Prof [Jiangping Zhou](https://www.arch.hku.hk/staff/upad/zhou-jiangping/) at The University of Hong Kong
+- [MUSE Group (Mobility, Urban Space and Everyday Life)](https://musehku.github.io/), The University of Hong Kong: Prof [Jiangping Zhou](https://www.arch.hku.hk/staff/upad/zhou-jiangping/)
 - [Future Urban AI Studio](http://urbanintelligence.tech/eng.html), Tsinghua University: Prof Yuan Lai
 - [City Futures Research Centre](https://www.unsw.edu.au/research/city-futures), UNSW Sydney: Prof [Hoon Han](https://www.unsw.edu.au/staff/hoon-han)
 
