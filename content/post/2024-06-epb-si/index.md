@@ -30,6 +30,13 @@ image:
 projects: []
 ---
 
+{{% callout note %}}
+The special issue has been published in February 2026.
+The papers are available in [volume 53, issue 2](https://journals.sagepub.com/toc/epbb/53/2) of the journal.
+An editorial has also [been published](/publication/2026-epb-urbanai/).
+Thanks to all the authors for their interest and submitting their contributions.
+{{% /callout %}}
+
 Together with collaborators from Germany and USA, we are organising a special issue in [Environment and Planning B: Urban Analytics and City Science](https://journals.sagepub.com/home/EPB), on the topic of _Urban AI for a Sustainable Built Environment_.
 
 
