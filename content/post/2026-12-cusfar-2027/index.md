@@ -32,7 +32,7 @@ projects: []
 
 Our Lab is hosting the second Computational Urban Science Forum for Asia-Pacific Region (CUSFAR), which will take place online on Wednesday 6 January 2027.
 
-CUSFAR is an annual online forum that brings together six research groups that study cities with data:
+CUSFAR is an annual online forum of six research groups that study cities with data:
 
 - [Urban Design & Spatial Analytics Lab](https://junhwan89.cafe24.com/), Hanyang University ([Sugie Lee](https://scholar.google.com/citations?user=7va0w5sAAAAJ));
 - [Urban Analytics Lab](/), National University of Singapore ({{% mention "filip" %}});
@@ -45,5 +45,5 @@ The first edition was hosted by Hanyang University exactly a year earlier, on 6 
 This edition is planned as a half-day event, with a focus on early-career researchers.
 
 The forum is free and open for anyone to attend.
-More information is on the [event page](/events/cusfar2027/), where registration will open soon.
+More information is on the [event page](/events/cusfar2027/), where registration is open.
 
