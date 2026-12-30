@@ -83,7 +83,7 @@ email: ""
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
 # - Postdoctoral Research Fellows
-- People
+- Alumni
 
 ---
 Dr. Matias Quintana is a Research Fellow and Project Manager at the Singapore-ETH Centre (SEC) and NUS Urban Analytics Lab.
