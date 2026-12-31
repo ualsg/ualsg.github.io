@@ -65,6 +65,8 @@ The times below are in Singapore time.
 
 ### 09:30 Opening
 
+- {{% mention "filip" %}} (Urban Analytics Lab, National University of Singapore), convenor
+
 ### 09:40 Session 1: talks from the founding groups
 
 - Xuan Li (Urban Design & Spatial Analytics Lab, Hanyang University): *Demographics and Context-Aware Dynamic Population Generative Model in High-Density Urban Areas*
@@ -127,6 +129,12 @@ Talks by early-career faculty from other universities in the region.
 - [City Futures Research Centre](https://www.unsw.edu.au/research/city-futures), UNSW Sydney: Prof [Hoon Han](https://www.unsw.edu.au/staff/hoon-han)
 
 ![Map of the Asia-Pacific region showing the cities and universities of the six founding groups and of the four guest speakers of this edition](map.png "Founding groups and the guests of this edition. Map data: Natural Earth")
+
+## Poster
+
+![Poster of CUSFAR 2027 with the date, the programme, the speakers and a map of the participating universities](CUSFAR2027-poster.png "Poster of CUSFAR 2027")
+
+Feel free to share the poster: download it as a [PDF](CUSFAR2027-poster.pdf) or as an [image](CUSFAR2027-poster.png).
 
 ## Contact
 
