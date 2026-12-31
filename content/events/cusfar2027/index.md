@@ -40,8 +40,6 @@ It is free: [register here](https://nus-sg.zoom.us/webinar/register/WN_1WNWc6kMT
 
 Registration is free and open to everyone: [register here](https://nus-sg.zoom.us/webinar/register/WN_1WNWc6kMTbWbJPF5Y_uzLg).
 The forum is held as a Zoom webinar.
-After you register, Zoom emails you a personal link to join.
-It is fine to join only for a part of the event.
 
 ## Time
 
@@ -70,13 +68,13 @@ The times below are in Singapore time.
 ### 09:40 Session 1: talks from the founding groups
 
 - Xuan Li (Urban Design & Spatial Analytics Lab, Hanyang University): *Demographics and Context-Aware Dynamic Population Generative Model in High-Density Urban Areas*
-- Wenpei Li (Urban Analytics Lab, National University of Singapore): *Understanding Human–Environment Interactions in Urban Green Spaces through Multi-Source Data*
+- {{% mention "li-wenpei" %}} (Urban Analytics Lab, National University of Singapore): *Understanding Human–Environment Interactions in Urban Green Spaces through Multi-Source Data*
 - Jianqi Li (City Energy Lab, Seoul National University): *Quantum-assisted Design Optimization in the New Era of Quantum Computing: A Case Study of Climate-sensitive Urban Regeneration in A Seoul Neighborhood*
 
 ### 10:30 Three-minute talks, part 1
 
 - Junhyeon Kweon (Hanyang University): *The Geography of Platform Urbanism: Adoption Factors and Spatial Patterns in Everyday Reservation Services*
-- Hsin-Yu Cheng (National University of Singapore): *Missing, mismatched, misclassified: how much can we trust façade material data from street view imagery?*
+- {{% mention "hsin-yu" %}} (National University of Singapore): *Missing, mismatched, misclassified: how much can we trust façade material data from street view imagery?*
 - Subin Kim (Seoul National University): *A Benefit-Burden Siting Framework for Edge AI Data Centers in Constrained Urban Grids: Evidence from London*
 - Haoxiang Zhao (Tsinghua University): *Integrating citizen complaints and LLMs for urban health analysis*
 - Jiahui Sheng (UNSW Sydney): *Conceptualising, Designing and Evaluating Trustworthy GeoAI for Urban Development Assessment*
@@ -104,7 +102,7 @@ Talks by early-career faculty from other universities in the region.
 ### 12:55 Three-minute talks, part 2
 
 - Dakyum Lee (Hanyang University): *Identifying Unmanned Stores from Street View Imagery Using Multilingual OCR*
-- Daniela Reséndiz (National University of Singapore): *What is cooling, anyway? Tracing a risk we cannot see*
+- {{% mention "daniela" %}} (National University of Singapore): *What is cooling, anyway? Tracing a risk we cannot see*
 - Seojung Lee (Seoul National University): *Bringing AI into Participatory Urban Regeneration: A Real-World Case Study in Gajwa-dong, Incheon*
 - Edward Wenchuan Lai (Tsinghua University): *Rethinking urban liveability through AI and the politics of value trade-offs*
 - Shuwen Zheng (The University of Hong Kong): *Characterizing firm-led urban innovation environments through the work–residence–leisure nexus of knowledge workers*
@@ -113,13 +111,12 @@ Talks by early-career faculty from other universities in the region.
 
 ### 13:45 Outlook to CUSFAR 2028 and closing
 
-### How the talks work
+### Format
 
-- Talks last 10 minutes, followed by 3 minutes of questions from the audience.
-- Guest talks last up to 8 minutes, followed by questions.
-- Three-minute talks are given by graduate researchers (master's and PhD) of the founding groups, with one slide and no questions.
+- Talks last 8-10 minutes, followed by a few minutes of questions from the audience.
+- Three-minute talks are given in the 3MT format by graduate researchers of the founding groups, with one slide and no questions.
 
-## Founding groups and chairs
+## Founding groups and forum chairs
 
 - [Urban Design & Spatial Analytics Lab](https://junhwan89.cafe24.com/), Hanyang University: Prof [Sugie Lee](https://scholar.google.com/citations?user=7va0w5sAAAAJ)
 - [Urban Analytics Lab](/), National University of Singapore: Prof {{% mention "filip" %}}, host of this edition
@@ -143,7 +140,7 @@ For questions about the event, please contact {{% mention "filip" %}}.
 ## Next edition: CUSFAR 2028
 
 The forum moves to another founding group every year.
-The [City Energy Lab](https://gses.snu.ac.kr/research/laboratory/6) at Seoul National University is planned to host CUSFAR 2028.
+The [City Energy Lab](https://gses.snu.ac.kr/research/laboratory/6) at Seoul National University plans to host CUSFAR 2028.
 The date will be announced later.
 
 ## About the header image
