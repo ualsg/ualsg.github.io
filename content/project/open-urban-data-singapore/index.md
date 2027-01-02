@@ -8,7 +8,7 @@ authors: [filip, admin]
 tags: [open data, singapore, guide, index, long reads, teaching]
 categories: []
 date: 2026-03-16T08:04:48+08:00
-lastmod: 2026-04-08T19:30:00+08:00
+lastmod: 2027-01-02T16:19:13+08:00
 featured: true
 draft: false
 show_related: false
@@ -152,7 +152,7 @@ The location of bus stops and train stations is available at multiple locations:
 
 Besides data on bus stops, the [LTA DataMall](https://datamall.lta.gov.sg/content/datamall/en/dynamic-data.html) contains data on bus routes, bus services, and real-time bus arrivals.
 
-You may want to check [BusRouter SG](https://busrouter.sg) (together with its sister projects [RailRouter SG](https://railrouter.sg) and [TaxiRouter SG](https://taxirouter.sg)) for nice interactive web visualisations of this data -- all by [Chee Aun](https://github.com/cheeaun), who also maintains the underlying data in GitHub repos ([sgbusdata](https://github.com/cheeaun/sgbusdata), [busrouter-sg](https://github.com/cheeaun/busrouter-sg), etc.).
+[Chee Aun](https://github.com/cheeaun), who has built several [interactive tools with this data](#third-party-services-built-on-open-data), also maintains the underlying data in GitHub repos ([sgbusdata](https://github.com/cheeaun/sgbusdata), [busrouter-sg](https://github.com/cheeaun/busrouter-sg), etc.).
 Furthermore, there is a [GitHub repo](https://github.com/thecrapone/singapore-gtfs-2026) with data formatted according to the [General Transit Feed Specification (GTFS)](https://en.wikipedia.org/wiki/General_Transit_Feed_Specification).
 
 #### Origin-destination (OD) data and passenger volumes
@@ -176,7 +176,7 @@ Parking data is available in real-time for more than 2000 carparks in Singapore,
 
 {{< figure src="shawn-Y1H83J5IQog-unsplash.jpg" title="Photo by [Shawn](https://unsplash.com/@shawnanggg) on [Unsplash](https://unsplash.com/photos/black-porsche-911-on-road-during-daytime-Y1H83J5IQog)." lightbox="true" >}}
 
-The availability of taxis is another interesting API found on the [LTA DataMall](https://datamall.lta.gov.sg/content/datamall/en/dynamic-data.html). The API returns the location of each taxi that is currently available (not hired/busy taxis). Check out the [TaxiRouter SG](https://taxirouter.sg), which visualises this data in real-time.
+The availability of taxis is another interesting API found on the [LTA DataMall](https://datamall.lta.gov.sg/content/datamall/en/dynamic-data.html). The API returns the location of each taxi that is currently available (not hired/busy taxis).
 
 #### Traffic images
 
@@ -210,7 +210,7 @@ The [OneMap Themes API](https://www.onemap.gov.sg/apidocs/) is worth highlightin
 Keep in mind that data.gov.sg allows you to [filter](https://data.gov.sg/datasets?formats=GEOJSON|KML|SHP|KMZ&sort=relevancy&resultId=d_dbfabf16158d1b0e1c420627c0819168) all geospatial datasets they have.
 
 [TreesSG](http://trees.sg) contains locations and information about nearly one million trees, but cannot be downloaded.
-Check out [ExploreTrees.SG](https://exploretrees.sg), along with the underlying data in the [sgtreesdata GitHub repo](https://github.com/cheeaun/sgtreesdata), which contains data scraped from this service.
+The [sgtreesdata GitHub repo](https://github.com/cheeaun/sgtreesdata) contains data scraped from this service.
 
 On that note, you might also want to consider computing the amount of greenery at the street level using street view imagery, i.e. the Green View Index.
 Our open-source tool [ZenSVI](/project/zensvi/) can help with that -- it automates the entire pipeline from downloading SVI to computing greenery indicators and urban metrics.
@@ -286,10 +286,6 @@ The Twitter/X API is now not so attractive for research use due to prohibitive c
 In general, there is a lack of social media data for Singapore but also this topic should be approached with caution given both the access restrictions and the relatively low usage of some platforms locally.
 Some researchers have released global aggregated datasets like [this one](https://www.globalsentiment.mit.edu/dataset).
 
-### Web services (view-only)
-
-There are a few web services containing various interesting datasets (e.g. [OneMap](https://www.onemap.sg/main/v2/), [HDB Map Services](https://services2.hdb.gov.sg/web/fi10/emap.html), [URA SPACE](https://eservice.ura.gov.sg/maps/?service=GLSRELEASE&site=1018)), but not all of them can be downloaded, so they are not considered as [open data](https://opendatahandbook.org/guide/en/what-is-open-data/). Nevertheless, they may still be useful for viewing and visual exploration.
-
 ### Historical data
 
 A common limitation with some of the datasets is that they do not have historical data, or only retain a limited window.
@@ -306,6 +302,24 @@ The usual caveats:
 ### Further reading
 
 You might also want to check out [Open Geospatial Data SG](https://nusgis.org/data/) by NUS Geography collaborator [Yingwei Yan](https://discovery.nus.edu.sg/19079-yingwei-yan), which gives a high-level overview of data resources in Singapore and provides a presentation on technical details how to obtain datasets from some particular platforms.
+
+## Exploring data online
+
+### Official services
+
+There are a few web services containing various interesting datasets (e.g. [OneMap](https://www.onemap.sg/main/v2/), [HDB Map Services](https://services2.hdb.gov.sg/web/fi10/emap.html), [URA SPACE](https://eservice.ura.gov.sg/maps/?service=GLSRELEASE&site=1018)), but not all of them can be downloaded, so they are not considered as [open data](https://opendatahandbook.org/guide/en/what-is-open-data/). Nevertheless, they may still be useful for viewing and visual exploration.
+
+### Third-party services built on open data
+
+Some of the open data featured in this guide also powers free third-party services, which may be easier to navigate than the original sources and add features on top of them. Examples include:
+
+* [BusRouter SG](https://busrouter.sg), [RailRouter SG](https://railrouter.sg), and [TaxiRouter SG](https://taxirouter.sg) (public transport), [ExploreTrees.SG](https://exploretrees.sg) (trees), and [Check Weather SG](https://checkweather.sg) (rain and weather), all by [Chee Aun](https://github.com/cheeaun).
+* [srails](https://srails.com) -- the rail network in 2D and 3D, with station crowding and passenger flows between stations.
+* [SG Time Machine](https://vincentwesley.github.io/sg-time-machine/) -- an archive of live feeds (e.g. air quality, carpark and taxi availability, dengue clusters) since November 2026, with downloadable data.
+* [resalemap.sg](https://resalemap.sg) -- HDB resale transactions since 1990 on a map, with price trends and a free API.
+* [OpenProp](https://openprop.sg) -- HDB and private home prices and rents by block and project.
+
+These services are independent of our Lab and of the agencies providing the data. We have not verified their accuracy, so please check the original sources before using any figures in research.
 
 ## Our open tools and open datasets
 
@@ -343,3 +357,7 @@ The Awards and Conference are jointly organised by NTU, NIE, NUS, SIT, SMU, SUSS
 ## Have a suggestion for an entry? Spotted an error?
 
 [Get in touch](/#contact).
+
+---
+
+This website links to third-party websites, whose content may change. We are not responsible for their content.
