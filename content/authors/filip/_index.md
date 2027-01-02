@@ -93,11 +93,11 @@ user_groups:
 - People
 ---
 
-Filip Biljecki is an Associate Professor at the Department of Architecture (College of Design and Engineering) at the National University of Singapore.
+Filip Biljecki is Dean's Chair Associate Professor at the Department of Architecture (College of Design and Engineering) at the National University of Singapore.
 He is the founder and the principal investigator of the [NUS Urban Analytics Lab](/).
 In the early stages of the Lab development, [he was appointed]({{< ref "/post/2020-07-filip-pyp/index.md" >}}) as NUS Presidential Young Professor.
 
-Filip has published around 200 peer-reviewed articles, which have been cited over 15,000 times, and some of the work has been translated into practice such as implementation in standards.
+Filip has published more than 220 peer-reviewed articles, which have been cited over 16,000 times, and some of the work has been translated into practice such as implementation in standards.
 His awards include the Waldo Tobler Young Researcher Award in GIScience from the Austrian Academy of Sciences, the Gill Memorial Award from the Royal Geographical Society (with the Institute of British Geographers), and the NUS Annual Teaching Excellence Award.
 He has supervised dozens of students, leading them to publications in leading journals and placements at top universities and organisations.
 He delivered invited talks at more than 150 universities, events, and organisations worldwide.
@@ -129,18 +129,11 @@ The full list of his publications is available [here](https://filipbiljecki.com/
 
 ### Awards and honours (selected)
 
-* [Gill Memorial Award by the Royal Geographical Society (UK), 2026](https://www.rgs.org/about-us/our-work/medals-awards-and-prizes/society-medals-and-awards/2026)
-* Annual Teaching Excellence Award (ATEA), 2025
-* College Educator Award AY2023/2024, 2025
-* 3D GeoInfo best paper award, 2023
+* [Gill Memorial Award](https://www.rgs.org/about-us/our-work/medals-awards-and-prizes/society-medals-and-awards/2026), Royal Geographical Society (UK), 2026
 * Urban Informatics Paper of the Year Award, 2023
-* CDE Young Researcher Award (NUS), 2023
-* College Teaching Excellence Award (NUS), 2023
-* School Teaching Excellence Award (NUS), 2021
-* Top 2% scientists worldwide (Stanford University)
-* Presidential Young Professorship (NUS), 2020
-* buildingSMART International Special Distinction Winner for Innovation, 2019
+* 3D GeoInfo best paper award, 2023
 * EuroSDR (association of European national mapping and cadastral agencies, and universities) award for the best PhD thesis related to GIS in Europe, 2017
 * PhD degree conferred with highest honours (given at Dutch universities for top 5% best theses), 2017
 * 3D GeoInfo best paper award, 2017
-* Austrian Academy of Sciences -- Waldo Tobler Young Researcher Award in GIScience, 2015
+* Austrian Academy of Sciences -- [Waldo Tobler Young Researcher Award in GIScience](https://www.oeaw.ac.at/en/mitglieder/kommissionen/ehemalige-kommissionen/ehemalige-kommission-gi-science/aktivitaeten/waldo-tobler-awards/laureates), 2015
+* National University of Singapore: Dean's Chair, 2027; Annual Teaching Excellence Award (ATEA), 2025; College Educator Award AY2023/2024, 2025; CDE Young Researcher Award, 2023; College Teaching Excellence Award, 2023; School Teaching Excellence Award, 2021; Presidential Young Professorship, 2020
